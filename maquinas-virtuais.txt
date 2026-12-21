@@ -1,0 +1,5 @@
+Máquinas virtuais
+
+sudo apt update - atualiza a lista de pacotes.
+ip a - mostra as interffaces de rede.
+ping - testa a ligação a outra máquina.
