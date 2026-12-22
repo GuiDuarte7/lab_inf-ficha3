@@ -1,0 +1,4 @@
+Comandos de Git - Andre
+git status - mostra o estado do repositorio.
+git add - coloca alteracoes na area de preparacao.
+git commit - regista as alteracoes no historico.
