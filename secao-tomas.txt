@@ -1,3 +1,4 @@
 git status - Mostra o estado atual do repositório, indicando ficheiros modificados e na área de preparação.
 git log --oneline - Apresenta o histórico de commits de forma resumida, com um commit por linha.
 git branch - Lista os ramos locais do repositório e destaca o ramo em que te encontras.
+git pull - Atualiza o ramo local com as alterações do repositório remoto.
