@@ -3,3 +3,4 @@ Linha de comandos
 pwd - mostra a pasta atual.
 ls - lista os ficheiros e pastas da pasta atual.
 mkdir - cria uma pasta.
+cd - muda de pasta.
